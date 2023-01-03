@@ -1,0 +1,23 @@
+{
+  "staging": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-trackid-staging-222328-authRole",
+      "UnauthRoleArn": "arn:aws:iam::539608064838:role/amplify-trackid-staging-222328-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::539608064838:role/amplify-trackid-staging-222328-authRole",
+      "Region": "us-east-1",
+      "DeploymentBucketName": "amplify-trackid-staging-222328-deployment",
+      "UnauthRoleName": "amplify-trackid-staging-222328-unauthRole",
+      "StackName": "amplify-trackid-staging-222328",
+      "StackId": "arn:aws:cloudformation:us-east-1:539608064838:stack/amplify-trackid-staging-222328/ed76fc20-80b4-11ed-9ea2-0e7c22c2b06f",
+      "AmplifyAppId": "d1bg0gthuw56z6"
+    },
+    "categories": {
+      "auth": {
+        "trackid": {}
+      },
+      "api": {
+        "trackid": {}
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+type Kid @model @auth(rules: [{allow: public}]) {
+  id: ID!
+  name: String
+  email: String!
+  Nphone: String
+  gender: Boolean
+  address: [AWSJSON]
+  parentID: ID @index(name: "byParent")
+  Locations: [Location] @hasMany(indexName: "byKid", fields: ["id"])
+  categorie: Boolean
+}
+
+type Location @model @auth(rules: [{allow: public}]) {
+  id: ID!
+  Datetime: AWSDateTime!
+  position: AWSJSON
+  kidID: ID! @index(name: "byKid")
+}
+
+type Parent @model @auth(rules: [{allow: public}]) {
+  id: ID!
+  name: String
+  email: String!
+  Nphone: String
+  gender: Boolean
+  address: [AWSJSON]
+  Kids: [Kid] @hasMany(indexName: "byParent", fields: ["id"])
+  categorie: Boolean
+}
